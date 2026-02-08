@@ -1,0 +1,38 @@
+{
+  "latest": {
+    "version": "1.0.0",
+    "date": "2026-02-08",
+    "notes": "Initial release"
+  },
+  "platforms": {
+    "macos": {
+      "version": "1.0.0",
+      "date": "2026-02-08",
+      "minOS": "15.0",
+      "downloadUrl": "",
+      "sha256": "",
+      "notes": "Initial release"
+    },
+    "windows": {
+      "version": "1.0.0",
+      "date": "2026-02-08",
+      "minOS": "10",
+      "downloadUrl": "",
+      "sha256": "",
+      "notes": "Initial release"
+    }
+  },
+  "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-02-08",
+      "changes": [
+        "Local speech-to-text with whisper.cpp",
+        "Hold and toggle hotkey modes",
+        "4 whisper models (Nano, Lite, Pro, Ultra)",
+        "Auto-type transcription into active app",
+        "14-day trial with LemonSqueezy licensing"
+      ]
+    }
+  ]
+}
